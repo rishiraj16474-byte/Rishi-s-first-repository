@@ -1,2 +1,2 @@
-# Rishi-s-first-repository
+# Rishi's-first-repository
 This is my first Git Repository
